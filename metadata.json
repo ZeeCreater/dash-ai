@@ -1,0 +1,7 @@
+{
+  "name": "Dash AI",
+  "description": "A high-performance, animated AI interface featuring futuristic aesthetics and seamless interactions. Created by Zeeshan Sanpal.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
